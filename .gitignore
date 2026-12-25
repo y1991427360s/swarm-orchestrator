@@ -1,0 +1,5 @@
+.swarm/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
